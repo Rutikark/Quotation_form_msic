@@ -1,0 +1,116 @@
+#root {
+  /* max-width: 1280px; */
+  margin: 0px 300px;
+  padding: 2rem;
+  font-family: 'Times New Roman', Times, serif;
+  /* text-align: center; */
+}
+.form_body{
+  border: 1px solid black;
+  padding: 30px;
+}
+h1,h2{
+  color:blue;
+  background-color: rgb(232, 232, 239);
+}
+/* css for header */
+.contact-info{
+  display: flex;
+  flex-direction: row;
+  justify-content:space-between;
+}
+.ms-logo{
+  font-size:30px;
+  font-weight: 800;
+  color: blue;  
+  display: flex; 
+  justify-content:space-between;
+}
+.addr-owner{
+  display: flex;
+  flex-direction: row;
+}
+.addr-left{
+  display:flex;
+  flex-direction: column;
+}
+ .addr-left input{
+ padding: 8px 20px;
+ margin: 5px;
+ border-radius: 5px;
+ }
+ .addr-right img{
+  width: 120px;
+  height: 60px;
+  float: right;
+}
+ .addr-right input{
+  padding: 8px 20px;
+ margin: 5px;
+ border-radius: 5px;
+ float: right;
+ }
+ .customer-info{
+  display: flex;
+  flex-direction: row;
+ }
+ .customer-info .customer-details .date-of-purch{
+  display: flex;
+  flex-direction: column;
+ }
+ .customer-info input{
+   padding: 8px 20px;
+   margin: 5px;
+   border-radius: 5px;
+ }
+ .notes input{
+  padding: 8px 200px;
+  border-radius: 5px;
+ }
+
+ /* css for item table */
+ .item-table{
+   border: 1px solid black;
+  border-collapse: collapse;
+  
+ }
+ .item-table th{
+  border: 1px solid black;
+  border-collapse: collapse;
+  padding: 8px 30px;
+ }
+ .item-table td{
+   border: 1px solid black;
+  border-collapse: collapse;
+   text-align: center;
+ }
+ .item-space{
+    padding:5px 1px;
+ }
+ .total-amount{
+  border: 1px solid #000000;
+  padding: 5px 10px;
+  font-size: large;
+ }
+ .item-entry input{
+  padding:8px 10px;
+  border: 1px solid black;
+  border-radius: 10px;
+  margin: 10px;
+ }
+ .btn-AddItem{
+  background-color: rgb(219, 168, 91);
+ }
+ /* CSS for Footer Section */
+ .company-name{
+  font-family:'Times New Roman', Times, serif;
+  text-align: center;
+ }
+ .company-name p{
+  color: blue;
+ }
+  .term-conditions pre{
+   border: 1px solid black;
+   font-family: 'Times New Roman', Times, serif;
+   padding:0 10px;
+ }
